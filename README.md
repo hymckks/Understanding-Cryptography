@@ -20,6 +20,6 @@ Source files implementing the experiment
 Compile and run each experiment individually, e.g.:
 
 ```
-g++ caesar_cipher.cpp -o caesar_cipher
+g++ Q1.cpp -o caesar_cipher
 ./caesar_cipher
 ```
