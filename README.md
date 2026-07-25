@@ -1,4 +1,4 @@
-# Understanding-Cryptography
+# Understanding_Cryptography
 ## Beginner-friendly examples for learning cryptography
 
 This repository is a personal learning project. While studying *Understanding Cryptography: A Textbook for Students and Practitioners* by Christof Paar and Jan Pelzl, I revisited the lab assignments originally given by my undergraduate lecturer, Dr. Jiang and reimplemented them in C++ as a way to deepen my understanding of cryptographic concepts. Looking back, I owe him a (grudging) thanks for being so strict — turns out that rigor is exactly why these labs were worth revisiting years later.
